@@ -2,6 +2,11 @@
 
 All notable changes to the theme are listed here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the version line matches `@version` inside `190x4.theme.css`.
 
+## [4.6.3] — 2026-12-03
+
+### Fixed
+- 190x4 Eclipse 1.2.3: пинг в панели голоса стоит под значком сигнала и не наезжает на «Голосовая связь подключена», какой бы ширины ни была колонка каналов.
+
 ## [4.6.2] — 2026-11-22
 
 ### Changed
