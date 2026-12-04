@@ -2,6 +2,11 @@
 
 All notable changes to the theme are listed here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the version line matches `@version` inside `190x4.theme.css`.
 
+## [4.6.4] — 2026-12-04
+
+### Fixed
+- Стрелки «Назад» и «Дальше» в шапке окна снова показываются стрелками, а не пустыми квадратами — тема находит кнопки по их месту, потому что Discord убрал у них классы `back_` и `forward_`.
+
 ## [4.6.3] — 2026-12-03
 
 ### Fixed
