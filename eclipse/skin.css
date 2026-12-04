@@ -231,6 +231,8 @@ main[class*="chatContent_"] [class*="messageContent_"] { font-size: 15.5px !impo
 [class*="winButton_"][aria-label="Развернуть"], [class*="winButton_"][aria-label="Maximize"],
 [class*="winButton_"][aria-label="Восстановить"], [class*="winButton_"][aria-label="Restore"] { --x4-ico: var(--e-ico-win-max); }
 [class*="winButton_"][aria-label="Закрыть"], [class*="winButton_"][aria-label="Close"] { --x4-ico: var(--e-ico-win-close); }
+[class*="backForwardButtons_"] [class*="button_"]:first-child { --x4-ico: var(--e-ico-arrow-back); }
+[class*="backForwardButtons_"] [class*="button_"]:last-child { --x4-ico: var(--e-ico-arrow-forward); }
 [class*="bar_3zSH5d"] [aria-label="Почта"], [class*="bar_3zSH5d"] [aria-label="Inbox"] { --x4-ico: var(--e-ico-inbox); }
 [class*="bar_3zSH5d"] [aria-label="Помощь"], [class*="bar_3zSH5d"] [aria-label="Help"] { --x4-ico: var(--e-ico-question); }
 

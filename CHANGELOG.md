@@ -2,6 +2,11 @@
 
 All notable changes to the theme are listed here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the version line matches `@version` inside `190x4.theme.css`.
 
+## [4.6.5] — 2026-12-04
+
+### Changed
+- 190x4 Eclipse 1.2.5: стрелки «Назад» и «Дальше» в шапке нарисованы тушью, как кнопки окна.
+
 ## [4.6.4] — 2026-12-04
 
 ### Fixed
